@@ -1,0 +1,76 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Pet Care Scheduler</title>
+<style>
+body{font-family:Arial;background:#fef2f2;padding:25px}
+main{max-width:470px;margin:auto;background:white;padding:25px;border-radius:12px}
+input,select,button{width:100%;padding:12px;margin:8px 0;box-sizing:border-box}
+button{background:#dc2626;color:white;border:0;cursor:pointer}
+li{padding:12px;background:#fee2e2;margin:8px 0}
+</style>
+</head>
+<body>
+<main>
+<h1>Pet Care Scheduler</h1>
+<input id="pet" placeholder="Pet name">
+<select id="activity">
+<option>Feeding</option>
+<option>Grooming</option>
+<option>Walking</option>
+<option>Cleaning</option>
+<option>Vet Visit</option>
+</select>
+<input id="date" type="date">
+<button id="add">Add Care Schedule</button>
+<ul id="list"></ul>
+</main>
+<script>
+const pet=document.getElementById("pet");
+const activity=document.getElementById("activity");
+const date=document.getElementById("date");
+const list=document.getElementById("list");
+let schedules=JSON.parse(localStorage.getItem("petSchedules")||"[]");
+
+function save(){
+localStorage.setItem("petSchedules",JSON.stringify(schedules));
+render();
+}
+function render(){
+list.innerHTML="";
+schedules.forEach((item,index)=>{
+const li=document.createElement("li");
+li.textContent=item.pet+" — "+item.activity+" — "+item.date+" ";
+const del=document.createElement("button");
+del.textContent="Remove";
+del.onclick=()=>{
+schedules.splice(index,1);
+save();
+};
+li.append(del);
+list.append(li);
+});
+}
+document.getElementById("add").onclick=()=>{
+const name=pet.value.trim();
+if(!name||!date.value){
+alert("Enter pet name and date.");
+return;
+}
+schedules.push({
+pet:name,
+activity:activity.value,
+date:date.value
+});
+pet.value="";
+date.value="";
+save();
+};
+render();
+</script>
+</main>
+</body>
+</html>
