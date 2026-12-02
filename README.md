@@ -1,1 +1,12 @@
-# pet-care-scheduler
+# Pet Care Scheduler
+
+A simple tool for organizing pet care activities.
+
+## Features
+- Add pet information
+- Schedule care activities
+- Record appointments
+- Track pet care tasks
+
+## Purpose
+To help users manage their pets' daily care.
