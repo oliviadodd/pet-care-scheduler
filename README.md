@@ -10,3 +10,5 @@ A simple tool for organizing pet care activities.
 
 ## Purpose
 To help users manage their pets' daily care.
+## Example
+Schedule daily feeding and a veterinary appointment.
