@@ -12,3 +12,5 @@ A simple tool for organizing pet care activities.
 To help users manage their pets' daily care.
 ## Example
 Schedule daily feeding and a veterinary appointment.
+## Project Goals
+Support organized and consistent pet care routines.
