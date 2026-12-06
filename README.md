@@ -14,3 +14,6 @@ To help users manage their pets' daily care.
 Schedule daily feeding and a veterinary appointment.
 ## Project Goals
 Support organized and consistent pet care routines.
+## Key Benefits
+- Organized pet care records
+- Better appointment planning
