@@ -17,3 +17,5 @@ Support organized and consistent pet care routines.
 ## Key Benefits
 - Organized pet care records
 - Better appointment planning
+## Future Improvements
+- Add recurring pet care reminders.
