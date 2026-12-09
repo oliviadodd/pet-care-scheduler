@@ -19,3 +19,5 @@ Support organized and consistent pet care routines.
 - Better appointment planning
 ## Future Improvements
 - Add recurring pet care reminders.
+## Usage Tips
+Keep important pet care schedules up to date.
