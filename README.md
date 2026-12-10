@@ -21,3 +21,5 @@ Support organized and consistent pet care routines.
 - Add recurring pet care reminders.
 ## Usage Tips
 Keep important pet care schedules up to date.
+## Testing Checklist
+- [ ] Check recorded pet care schedules.
